@@ -1,6 +1,6 @@
 # Hi, I'm Shefa Tabassum 👋
 
-Computer Science graduate from Dhaka, Bangladesh. I like building things end to end: web apps, small games, and machine-learning experiments.
+Computer Science graduate. I like building things end to end: web apps, small games, and machine-learning experiments.
 
 - 🌱 Currently building web apps with **Next.js** and **TypeScript**
 - 🎮 Made game prototypes for the IUT National ICT Fest Game Jam 2024
