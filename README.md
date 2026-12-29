@@ -7,3 +7,6 @@ These days I build web apps with **Next.js** and **TypeScript**. Before that, I 
 I enjoy game jams too: I made [**It's Hard to Cook Sushi**](https://github.com/Shefa21/ItsHardToCookSushi) and worked on [**Spellbound Chef**](https://github.com/Shefa21/Spellbound-Chef-Magical-Mayhem) for the IUT National ICT Fest Game Jam 2024. I've also built web systems in PHP, like a [**research paper manager**](https://github.com/Shefa21/RPMS), and keep my [**data structures**](https://github.com/Shefa21/Data-Structure-and-Algorithm) and [**LeetCode**](https://github.com/Shefa21/leetcode-solutions) practice in C++.
 
 I mostly work with TypeScript, JavaScript, React, Python and C++.
+
+#### Let's connect!
+[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/shefa-tabassum-65305120b/)
