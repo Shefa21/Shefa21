@@ -2,7 +2,7 @@
 
 I'm **Shefa**, a Computer Science graduate who likes building things end to end: web apps, small games and machine-learning experiments.
 
-These days I build web apps with **Next.js** and **TypeScript**. Before that, I worked on [**AI stock market prediction**](https://github.com/Shefa21/ai-stock-market-prediction), using machine learning to forecast market trends and investment risk, and designed a [**custom 15-bit CPU**](https://github.com/Shefa21/15_bits_CPU) with its own instruction set and a Python assembler.
+These days I build web apps with **Next.js** and **TypeScript**. Before that, I [**tested whether AI can predict the stock market**](https://github.com/Shefa21/ai-stock-market-prediction): eight models, from linear regression to a Temporal Fusion Transformer, against a simple random-walk guess on 50 stocks (none beat it). I also designed a [**custom 15-bit CPU**](https://github.com/Shefa21/15_bits_CPU) with its own instruction set and a Python assembler.
 
 I enjoy game jams too: I made [**It's Hard to Cook Sushi**](https://github.com/Shefa21/ItsHardToCookSushi) and worked on [**Spellbound Chef**](https://github.com/Shefa21/Spellbound-Chef-Magical-Mayhem) for the IUT National ICT Fest Game Jam 2024. I've also built web systems in PHP, like a [**research paper manager**](https://github.com/Shefa21/RPMS), and keep my [**data structures**](https://github.com/Shefa21/Data-Structure-and-Algorithm) and [**LeetCode**](https://github.com/Shefa21/leetcode-solutions) practice in C++.
 
