@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shefa ✦
+# Hi, I'm Shefa <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="32" height="32" />
 
 **Computer Science graduate · Creative Technologist · Builder of quiet, playful software**
 
@@ -30,7 +30,7 @@ Whether I'm painting a 16-bit pixel world in code, growing an interactive 3D val
 | Project | What it is | Craft & Stack |
 | :--- | :--- | :--- |
 | **[Lifeform](https://github.com/Shefa21/lifeform)** · [Live ↗](https://lifeform-kappa.vercel.app/) | A calm daily activity log, goal tracker, and monthly/yearly "Wrapped" paired with an interactive 3D valley world that grows from your entries — backed by strict Postgres Row Level Security and automated DB isolation tests. | `Next.js` · `TypeScript` · `Three.js` · `Supabase` · `Vitest` |
-| **[Bangla-Abenteuer](https://github.com/Shefa21/bangla-abenteuer)** · [Live ↗](https://bangla-abenteuer.vercel.app/) | A 125-level, offline-first pixel-art adventure for German speakers learning everyday Dhaka Bangla — complete with procedural day/night worlds, 2,500+ cached audio clips, and voice-comparison practice. | `Next.js` · `TypeScript` · `Tailwind` · `Framer Motion` · `Supabase` · `PWA` |
+| **[Bangla-Abenteuer](https://github.com/Shefa21/bangla-abenteuer)** · [Live ↗](https://bangla-abenteuer.vercel.app/) | A 125-level, offline-first pixel-art adventure for German speakers learning everyday spoken Dhaka Bangla — complete with procedural day/night worlds, 2,500+ cached audio clips, and voice-comparison practice. | `Next.js` · `TypeScript` · `Tailwind` · `Framer Motion` · `Supabase` · `PWA` |
 | **[DeutschPass](https://github.com/Shefa21/deutschpass)** · [Live ↗](https://deutschpass-red.vercel.app/) | An exam studio for Goethe-Zertifikat & ÖSD (A1–C2) featuring timed mock exams, spaced repetition across 3,750+ words, a procedural canvas skyline, and optional AI grading — built with zero frameworks or build steps. | `Vanilla JS` · `HTML5 Canvas` · `Service Worker` · `Supabase` · `Gemini API` |
 | **[AI Stock Market Prediction](https://github.com/Shefa21/ai-stock-market-prediction)** | An honest empirical benchmark comparing 8 models — from Linear Regression to LSTM, N-BEATS, and a Temporal Fusion Transformer — walk-forward across 50 US stocks against a random walk *(spoiler: none beat it)*. | `Python` · `PyTorch` · `scikit-learn` · `Streamlit` · `Diebold–Mariano` |
 | **[15-Bit CPU](https://github.com/Shefa21/15_bits_CPU)** | A custom single-cycle MIPS-style processor designed from logic gates in Logisim, paired with a zero-dependency Python assembler (`.asm` → `.hex`) and unit tests. | `Computer Architecture` · `Logisim` · `Python` |
