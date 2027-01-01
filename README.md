@@ -2,7 +2,7 @@
 
 # Hi, I'm Shefa <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="32" height="32" />
 
-**Computer Science graduate · Creative Technologist · Builder of quiet, playful software**
+**Computer Science graduate · Creative Technologist · Software built with craft & rigor**
 
 *Where code meets craft — 3D valleys, pixel worlds, language tools, custom silicon, and honest experiments.*
 
