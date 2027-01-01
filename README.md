@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shefa <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="32" height="32" />
+# Hi, I'm Shefa <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="32" height="32" />
 
 **Computer Science graduate · Creative Technologist · Builder of quiet, playful software**
 
